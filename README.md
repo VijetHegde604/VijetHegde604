@@ -27,38 +27,50 @@ I’m a software engineer focused on **backend development, Linux, and infrastru
 <table>
   <tr>
     <td width="50%" valign="top">
+      <br />
       <h3><a href="https://github.com/VijetHegde604/throttle">Throttle</a></h3>
       <p>A concurrent fixed-window rate limiter for Go, with HTTP middleware and per-client request tracking.</p>
       <sub>Go · HTTP · Concurrency</sub>
+      <br />
     </td>
     <td width="50%" valign="top">
+      <br />
       <h3><a href="https://github.com/VijetHegde604/pulse">Pulse</a></h3>
       <p>A modular CLI job runner with SQLite persistence, command execution, streamed output, and lifecycle tracking.</p>
       <sub>Go · SQLite · CLI</sub>
+      <br />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <br />
       <h3><a href="https://github.com/VijetHegde604/system-monitor-api">System Monitor API</a></h3>
       <p>A Python service that collects system metrics and exposes them through a JSON HTTP API.</p>
       <sub>Python · API · Linux</sub>
+      <br />
     </td>
     <td width="50%" valign="top">
+      <br />
       <h3><a href="https://github.com/VijetHegde604/nixos-config">NixOS Configuration</a></h3>
       <p>Flake-based NixOS and Home Manager configuration for a Linux workstation and self-hosted server.</p>
       <sub>Nix · NixOS · Home Manager</sub>
+      <br />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <br />
       <h3><a href="https://github.com/VijetHegde604/forgejo-mirror">Forgejo Mirror</a></h3>
       <p>Python automation that discovers GitHub repositories and provisions Forgejo pull mirrors.</p>
       <sub>Python · GitHub API · Forgejo</sub>
+      <br />
     </td>
     <td width="50%" valign="top">
+      <br />
       <h3><a href="https://github.com/VijetHegde604/GeoGenie">GeoGenie</a></h3>
       <p>A mobile landmark recognition app, paired with a service for image similarity search and location-aware information.</p>
       <sub>Expo · React Native · FastAPI</sub>
+      <br />
     </td>
   </tr>
 </table>
