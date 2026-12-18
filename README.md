@@ -1,36 +1,83 @@
-# Vijet Hegde
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Vijet Hegde — Backend systems, Linux, and infrastructure" width="100%" />
+</div>
 
-Software engineer working across backend development and Linux systems. I build with **Go** and **Python**, and enjoy working on the infrastructure, automation, and tooling around the software.
+<div align="center">
+  <a href="https://vijethegde604.github.io">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/vijet-hegde/">LinkedIn</a> ·
+  <a href="mailto:vijethegde604@gmail.com">Email</a>
+</div>
 
-[Portfolio](https://vijethegde604.github.io) · [GitHub](https://github.com/VijetHegde604) · [LinkedIn](https://www.linkedin.com/in/vijet-hegde/) · [Email](mailto:vijethegde604@gmail.com)
+<br />
 
-## Focus
+## A little about me
 
-- **Backend:** Go, Python, FastAPI, Django REST Framework
-- **Data:** PostgreSQL, SQLite
-- **Systems:** Linux, NixOS, Nix flakes, Bash, systemd
-- **Infrastructure:** Docker, Tailscale, Forgejo, self-hosting
+I’m a software engineer focused on **backend development, Linux, and infrastructure**. I enjoy understanding how systems work, then building tools that make them more useful and reliable. Most of my recent work is in Go and Python, alongside the automation and systems around the application.
 
-## Selected projects
+<p>
+  <img src="https://img.shields.io/badge/GO-121110?style=flat-square&logo=go&logoColor=e8a24a" alt="Go" />
+  <img src="https://img.shields.io/badge/PYTHON-121110?style=flat-square&logo=python&logoColor=e8a24a" alt="Python" />
+  <img src="https://img.shields.io/badge/LINUX-121110?style=flat-square&logo=linux&logoColor=e8a24a" alt="Linux" />
+  <img src="https://img.shields.io/badge/NIXOS-121110?style=flat-square&logo=nixos&logoColor=e8a24a" alt="NixOS" />
+  <img src="https://img.shields.io/badge/DOCKER-121110?style=flat-square&logo=docker&logoColor=e8a24a" alt="Docker" />
+</p>
 
-- [Throttle](https://github.com/VijetHegde604/throttle) — Concurrent Go fixed-window rate limiter with HTTP middleware, per-client request tracking, concurrency tests, and graceful shutdown.
-- [Pulse](https://github.com/VijetHegde604/pulse) — Modular Go CLI job runner with SQLite persistence, command execution, real-time output streaming, and job lifecycle tracking.
-- [System Monitor API](https://github.com/VijetHegde604/system-monitor-api) — Python service that collects system metrics and exposes them through a JSON HTTP API.
-- [NixOS Configuration](https://github.com/VijetHegde604/nixos-config) — Flake-based NixOS and Home Manager configuration for a Linux workstation and a self-hosted server.
-- [Forgejo Mirror](https://github.com/VijetHegde604/forgejo-mirror) — Python automation tool that discovers GitHub repositories and provisions Forgejo pull mirrors.
-- [GeoGenie](https://github.com/VijetHegde604/GeoGenie) — Landmark recognition mobile application built with Expo and React Native.
-- [GeoGenie Backend](https://github.com/VijetHegde604/GeoGenie-backend) — FastAPI service for landmark recognition using image embeddings, FAISS similarity search, GPS metadata, and landmark information retrieval.
+## Selected work
 
-## Experience
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/throttle">Throttle</a></h3>
+      <p>A concurrent fixed-window rate limiter for Go, with HTTP middleware and per-client request tracking.</p>
+      <sub>Go · HTTP · Concurrency</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/pulse">Pulse</a></h3>
+      <p>A modular CLI job runner with SQLite persistence, command execution, streamed output, and lifecycle tracking.</p>
+      <sub>Go · SQLite · CLI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/system-monitor-api">System Monitor API</a></h3>
+      <p>A Python service that collects system metrics and exposes them through a JSON HTTP API.</p>
+      <sub>Python · API · Linux</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/nixos-config">NixOS Configuration</a></h3>
+      <p>Flake-based NixOS and Home Manager configuration for a Linux workstation and self-hosted server.</p>
+      <sub>Nix · NixOS · Home Manager</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/forgejo-mirror">Forgejo Mirror</a></h3>
+      <p>Python automation that discovers GitHub repositories and provisions Forgejo pull mirrors.</p>
+      <sub>Python · GitHub API · Forgejo</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/GeoGenie">GeoGenie</a></h3>
+      <p>A mobile landmark recognition app, paired with a service for image similarity search and location-aware information.</p>
+      <sub>Expo · React Native · FastAPI</sub>
+    </td>
+  </tr>
+</table>
 
-**Full Stack Engineering Intern · Dscape.AI**
+<p align="center"><a href="https://github.com/VijetHegde604?tab=repositories">Explore all repositories →</a></p>
 
-## Education & recognition
+## Experience & recognition
 
-- B.E. in Computer Science and Engineering · AMC Engineering College
-- IEEE publication · December 2025. *Publication title and link: [add details]*
-- Intellecthon 2025 · Best Innovative Idea
+- **Full Stack Engineering Intern · Dscape.AI** — worked on REST APIs, PostgreSQL, backend maintenance, and Docker-based workflows.
+- **IEEE publication · INSPIRE 2025** — *ML-Powered Platform for Real-Time Historical Site Identification and Narrative Generation using Deep Learning*; [read on IEEE Xplore](https://ieeexplore.ieee.org/document/11300486).
+- **Intellecthon 2025** — Best Innovative Idea.
+- **B.E. Computer Science and Engineering** · AMC Engineering College.
 
-## More projects
+## Beyond the application
 
-[Linux Setup Scripts](https://github.com/VijetHegde604/linux-setup-scripts) — Linux workstation setup scripts, desktop configuration, shell customization, and system utilities.
+Linux and NixOS · systemd and Bash · Docker and self-hosting · Tailscale · PostgreSQL and SQLite
+
+---
+
+<div align="center">
+  <sub>Building steadily, learning by making, and paying attention to what runs underneath.</sub>
+</div>
