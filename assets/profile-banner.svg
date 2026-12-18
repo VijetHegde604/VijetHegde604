@@ -1,48 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" fill="none">
   <defs>
-    <linearGradient id="bg" x1="60" y1="26" x2="1110" y2="330" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#1B1916"/>
-      <stop offset="1" stop-color="#10100F"/>
+    <linearGradient id="bg" x1="40" y1="0" x2="1140" y2="312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C1A16"/>
+      <stop offset="0.55" stop-color="#141311"/>
+      <stop offset="1" stop-color="#0F0F0E"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(275 0 0 210 1015 146)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#E8A24A" stop-opacity=".18"/>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C69A5E" stop-opacity="0.30"/>
+      <stop offset="0.45" stop-color="#C69A5E" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#C69A5E" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(290 0 0 220 915 156)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8A24A" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#E8A24A" stop-opacity="0.05"/>
       <stop offset="1" stop-color="#E8A24A" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="rule" x1="64" y1="254" x2="1110" y2="254" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#E8A24A" stop-opacity=".9"/>
-      <stop offset=".58" stop-color="#C69A5E" stop-opacity=".35"/>
+    <linearGradient id="rule" x1="66" y1="234" x2="1134" y2="234" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8A24A" stop-opacity="0.92"/>
+      <stop offset="0.55" stop-color="#C69A5E" stop-opacity="0.32"/>
       <stop offset="1" stop-color="#C69A5E" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0V26" stroke="#C69A5E" stroke-opacity=".11" stroke-width="1"/>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#C69A5E" stroke-opacity="0.09" stroke-width="1"/>
     </pattern>
-    <mask id="fade">
-      <rect x="685" y="20" width="485" height="270" fill="url(#fadeGrad)"/>
-    </mask>
-    <linearGradient id="fadeGrad" x1="685" y1="155" x2="1170" y2="155" gradientUnits="userSpaceOnUse">
+    <linearGradient id="fadeGrad" x1="640" y1="156" x2="1200" y2="156" gradientUnits="userSpaceOnUse">
       <stop stop-color="white" stop-opacity="0"/>
-      <stop offset=".48" stop-color="white"/>
-      <stop offset="1" stop-color="white" stop-opacity=".65"/>
+      <stop offset="0.32" stop-color="white" stop-opacity="0.88"/>
+      <stop offset="0.72" stop-color="white" stop-opacity="1"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.55"/>
     </linearGradient>
+    <mask id="fade">
+      <rect x="640" y="0" width="560" height="312" fill="url(#fadeGrad)"/>
+    </mask>
+    <clipPath id="clip">
+      <rect width="1200" height="312" rx="18"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
-  <g mask="url(#fade)" opacity=".72">
-    <path d="M746 81h92v62h102V81h114M746 241h92v-62h102v62h114M838 112h102m-102 100h102" stroke="#806642" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M746 161h92m102 0h114M889 81v56m0 48v56" stroke="#806642" stroke-opacity=".55" stroke-width="1" stroke-linecap="round"/>
-    <rect x="727" y="62" width="38" height="38" rx="19" fill="#191714" stroke="#806642"/>
-    <rect x="1040" y="62" width="38" height="38" rx="19" fill="#191714" stroke="#806642"/>
-    <rect x="727" y="222" width="38" height="38" rx="19" fill="#191714" stroke="#806642"/>
-    <rect x="1040" y="222" width="38" height="38" rx="19" fill="#191714" stroke="#806642"/>
-    <path d="m889 111 30 16v33l-30 16-30-16v-33l30-16Z" fill="#34291B" stroke="#C69A5E" stroke-width="1.5"/>
-    <path d="m859 127 30 16v33l-30-16v-33Zm30 16 30-16v33l-30 16v-33Z" fill="#211D18" stroke="#A88351" stroke-width="1.2"/>
-    <circle cx="889" cy="160" r="3" fill="#E8A24A"/>
-    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)"/>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="312" fill="url(#bg)"/>
+    <rect width="1200" height="312" fill="url(#glow)"/>
+
+    <g mask="url(#fade)">
+      <rect x="0" y="0" width="1200" height="312" fill="url(#grid)"/>
+
+      <g opacity="0.82">
+        <path d="M775 80h69v30h112V80h69M775 232h69v-30h112v30h69" stroke="#806642" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M760 156h110m60 0h110M900 110v11m0 70v11" stroke="#806642" stroke-opacity="0.58" stroke-width="1" stroke-linecap="round"/>
+
+        <path d="M756 99v53m0 8v53M1044 99v53m0 8v53" stroke="#806642" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 5" stroke-linecap="round"/>
+
+        <circle cx="756" cy="80" r="19" fill="#171512" stroke="#806642" stroke-width="1.2"/>
+        <circle cx="756" cy="80" r="3" fill="#C69A5E" fill-opacity="0.8"/>
+
+        <circle cx="1044" cy="80" r="19" fill="#171512" stroke="#806642" stroke-width="1.2"/>
+        <circle cx="1044" cy="80" r="3" fill="#C69A5E" fill-opacity="0.8"/>
+
+        <circle cx="756" cy="232" r="19" fill="#171512" stroke="#806642" stroke-width="1.2"/>
+        <circle cx="756" cy="232" r="3" fill="#C69A5E" fill-opacity="0.8"/>
+
+        <circle cx="1044" cy="232" r="19" fill="#171512" stroke="#806642" stroke-width="1.2"/>
+        <circle cx="1044" cy="232" r="3" fill="#C69A5E" fill-opacity="0.8"/>
+
+        <circle cx="756" cy="156" r="4" fill="#171512" stroke="#806642" stroke-width="1.1"/>
+        <circle cx="1044" cy="156" r="4" fill="#171512" stroke="#806642" stroke-width="1.1"/>
+
+        <path d="M900 121l30 17v36l-30 17-30-17v-36l30-17Z" fill="#2E2417" stroke="#C69A5E" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M870 138l30 18v35l-30-17v-36Zm30 18l30-18v36l-30 17v-35Z" fill="#1E1A15" stroke="#A88351" stroke-width="1.1" stroke-linejoin="round"/>
+        <circle cx="900" cy="156" r="7.5" fill="#E8A24A" fill-opacity="0.14" stroke="#E8A24A" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="900" cy="156" r="2.8" fill="#E8A24A"/>
+      </g>
+    </g>
+
+    <text x="66" y="70" fill="#C69A5E" font-family="monospace" font-size="13" letter-spacing="2.4">SOFTWARE ENGINEER  /  BENGALURU, INDIA</text>
+    <text x="62" y="148" fill="#ECE8DF" font-family="Georgia,serif" font-size="62" letter-spacing="-2.6">Vijet Hegde<tspan fill="#E8A24A">.</tspan></text>
+    <text x="66" y="191" fill="#B1ABA0" font-family="Arial,sans-serif" font-size="19.5">Backend software and the systems around it.</text>
+
+    <path d="M66 234h1068" stroke="url(#rule)"/>
+    <circle cx="66" cy="234" r="3" fill="#E8A24A"/>
+    <text x="66" y="264" fill="#9C9487" font-family="monospace" font-size="11.5" letter-spacing="1.6">GO  ·  PYTHON  ·  LINUX  ·  INFRASTRUCTURE</text>
   </g>
-  <text x="66" y="88" fill="#C69A5E" font-family="monospace" font-size="13" letter-spacing="2.4">SOFTWARE ENGINEER  /  BENGALURU, INDIA</text>
-  <text x="62" y="170" fill="#ECE8DF" font-family="Georgia,serif" font-size="60" letter-spacing="-2.8">Vijet Hegde<tspan fill="#E8A24A">.</tspan></text>
-  <text x="66" y="211" fill="#B1ABA0" font-family="Arial,sans-serif" font-size="19">Backend software and the systems around it.</text>
-  <path d="M66 255h1068" stroke="url(#rule)"/>
-  <circle cx="67" cy="255" r="3" fill="#E8A24A"/>
-  <text x="66" y="283" fill="#9C9487" font-family="monospace" font-size="11" letter-spacing="1.5">GO  ·  PYTHON  ·  LINUX  ·  INFRASTRUCTURE</text>
+
+  <rect x="0.5" y="0.5" width="1199" height="311" rx="17.5" stroke="url(#border)" stroke-width="1"/>
 </svg>

@@ -3,12 +3,8 @@
 </div>
 
 <div align="center">
-  <a href="https://vijethegde604.github.io">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/vijet-hegde/">LinkedIn</a> ·
-  <a href="mailto:vijethegde604@gmail.com">Email</a>
+  <a href="https://vijethegde604.github.io">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vijet-hegde/">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:vijethegde604@gmail.com">Email</a>
 </div>
-
-<br />
 
 ## A little about me
 
@@ -24,56 +20,15 @@ I’m a software engineer focused on **backend development, Linux, and infrastru
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <h3><a href="https://github.com/VijetHegde604/throttle">Throttle</a></h3>
-      <p>A concurrent fixed-window rate limiter for Go, with HTTP middleware and per-client request tracking.</p>
-      <sub>Go · HTTP · Concurrency</sub>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <h3><a href="https://github.com/VijetHegde604/pulse">Pulse</a></h3>
-      <p>A modular CLI job runner with SQLite persistence, command execution, streamed output, and lifecycle tracking.</p>
-      <sub>Go · SQLite · CLI</sub>
-      <br />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <h3><a href="https://github.com/VijetHegde604/system-monitor-api">System Monitor API</a></h3>
-      <p>A Python service that collects system metrics and exposes them through a JSON HTTP API.</p>
-      <sub>Python · API · Linux</sub>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <h3><a href="https://github.com/VijetHegde604/nixos-config">NixOS Configuration</a></h3>
-      <p>Flake-based NixOS and Home Manager configuration for a Linux workstation and self-hosted server.</p>
-      <sub>Nix · NixOS · Home Manager</sub>
-      <br />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <h3><a href="https://github.com/VijetHegde604/forgejo-mirror">Forgejo Mirror</a></h3>
-      <p>Python automation that discovers GitHub repositories and provisions Forgejo pull mirrors.</p>
-      <sub>Python · GitHub API · Forgejo</sub>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <h3><a href="https://github.com/VijetHegde604/GeoGenie">GeoGenie</a></h3>
-      <p>A mobile landmark recognition app, paired with a service for image similarity search and location-aware information.</p>
-      <sub>Expo · React Native · FastAPI</sub>
-      <br />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/VijetHegde604/throttle"><img src="assets/work-throttle.svg" alt="Throttle — A concurrent fixed-window rate limiter for Go, with HTTP middleware and per-client request tracking." width="49%" /></a>&nbsp;<a href="https://github.com/VijetHegde604/pulse"><img src="assets/work-pulse.svg" alt="Pulse — A modular CLI job runner with SQLite persistence, streamed command output, and lifecycle tracking." width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/VijetHegde604/system-monitor-api"><img src="assets/work-system-monitor-api.svg" alt="System Monitor API — A Python service that collects system metrics and exposes them through a JSON HTTP API." width="49%" /></a>&nbsp;<a href="https://github.com/VijetHegde604/nixos-config"><img src="assets/work-nixos-config.svg" alt="NixOS Configuration — Flake-based NixOS and Home Manager configuration for a Linux workstation and self-hosted server." width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/VijetHegde604/forgejo-mirror"><img src="assets/work-forgejo-mirror.svg" alt="Forgejo Mirror — Python automation that discovers GitHub repositories and provisions Forgejo pull mirrors." width="49%" /></a>&nbsp;<a href="https://github.com/VijetHegde604/GeoGenie"><img src="assets/work-geogenie.svg" alt="GeoGenie — A mobile landmark recognition app paired with a service for similarity search and location context." width="49%" /></a>
+</p>
 
 <p align="center"><a href="https://github.com/VijetHegde604?tab=repositories">Explore all repositories →</a></p>
 
