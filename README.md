@@ -10,72 +10,74 @@
 
 <br />
 
-## About
+## A little about me
 
-I’m a software engineer focused on **backend development, Linux, and infrastructure**. I enjoy understanding how systems work, then building tools that make them more useful and reliable. Most of my recent work is in Go and Python.
+I’m a software engineer focused on **backend development, Linux, and infrastructure**. I enjoy understanding how systems work, then building tools that make them more useful and reliable. Most of my recent work is in Go and Python, alongside the automation and systems around the application.
 
-<sub>Go · Python · Linux · NixOS · Docker · PostgreSQL</sub>
+<p>
+  <img src="https://img.shields.io/badge/GO-121110?style=flat-square&logo=go&logoColor=e8a24a" alt="Go" />
+  <img src="https://img.shields.io/badge/PYTHON-121110?style=flat-square&logo=python&logoColor=e8a24a" alt="Python" />
+  <img src="https://img.shields.io/badge/LINUX-121110?style=flat-square&logo=linux&logoColor=e8a24a" alt="Linux" />
+  <img src="https://img.shields.io/badge/NIXOS-121110?style=flat-square&logo=nixos&logoColor=e8a24a" alt="NixOS" />
+  <img src="https://img.shields.io/badge/DOCKER-121110?style=flat-square&logo=docker&logoColor=e8a24a" alt="Docker" />
+</p>
 
 ## Selected work
 
-### [Throttle](https://github.com/VijetHegde604/throttle)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/throttle">Throttle</a></h3>
+      <p>A concurrent fixed-window rate limiter for Go, with HTTP middleware and per-client request tracking.</p>
+      <sub>Go · HTTP · Concurrency</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/pulse">Pulse</a></h3>
+      <p>A modular CLI job runner with SQLite persistence, command execution, streamed output, and lifecycle tracking.</p>
+      <sub>Go · SQLite · CLI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/system-monitor-api">System Monitor API</a></h3>
+      <p>A Python service that collects system metrics and exposes them through a JSON HTTP API.</p>
+      <sub>Python · API · Linux</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/nixos-config">NixOS Configuration</a></h3>
+      <p>Flake-based NixOS and Home Manager configuration for a Linux workstation and self-hosted server.</p>
+      <sub>Nix · NixOS · Home Manager</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/forgejo-mirror">Forgejo Mirror</a></h3>
+      <p>Python automation that discovers GitHub repositories and provisions Forgejo pull mirrors.</p>
+      <sub>Python · GitHub API · Forgejo</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VijetHegde604/GeoGenie">GeoGenie</a></h3>
+      <p>A mobile landmark recognition app, paired with a service for image similarity search and location-aware information.</p>
+      <sub>Expo · React Native · FastAPI</sub>
+    </td>
+  </tr>
+</table>
 
-A concurrent fixed-window rate limiter with HTTP middleware and per-client request tracking.
+<p align="center"><a href="https://github.com/VijetHegde604?tab=repositories">Explore all repositories →</a></p>
 
-<sub>Go · HTTP · Concurrency</sub>
+## Experience & recognition
 
-### [Pulse](https://github.com/VijetHegde604/pulse)
+- **Full Stack Engineering Intern · Dscape.AI** — worked on REST APIs, PostgreSQL, backend maintenance, and Docker-based workflows.
+- **IEEE publication · INSPIRE 2025** — *ML-Powered Platform for Real-Time Historical Site Identification and Narrative Generation using Deep Learning*; [read on IEEE Xplore](https://ieeexplore.ieee.org/document/11300486).
+- **Intellecthon 2025** — Best Innovative Idea.
+- **B.E. Computer Science and Engineering** · AMC Engineering College.
 
-A Go CLI job runner with SQLite persistence, streamed command output, and lifecycle tracking.
-
-<sub>Go · SQLite · CLI</sub>
-
-### [System Monitor API](https://github.com/VijetHegde604/system-monitor-api)
-
-A Python service that collects system metrics and exposes them through a JSON HTTP API.
-
-<sub>Python · API · Linux</sub>
-
-### [NixOS Configuration](https://github.com/VijetHegde604/nixos-config)
-
-Flake-based NixOS and Home Manager configuration for a workstation and self-hosted server.
-
-<sub>Nix · Home Manager · Linux</sub>
-
-### [Forgejo Mirror](https://github.com/VijetHegde604/forgejo-mirror)
-
-Python automation to discover GitHub repositories and configure Forgejo pull mirrors.
-
-<sub>Python · GitHub API · Forgejo</sub>
-
-### [GeoGenie](https://github.com/VijetHegde604/GeoGenie)
-
-A mobile landmark recognition app, with a [FastAPI backend](https://github.com/VijetHegde604/GeoGenie-backend) for image similarity search and location-aware details.
-
-<sub>Expo · React Native · FastAPI</sub>
-
-[Browse all repositories →](https://github.com/VijetHegde604?tab=repositories)
-
-## Experience
-
-### Full Stack Engineering Intern · Dscape.AI
-
-**Dec 2025 – Apr 2026**
-
-Contributed to REST APIs, PostgreSQL, backend maintenance, and Docker workflows.
-
-## Education & recognition
-
-- **B.E. in Computer Science and Engineering** · AMC Engineering College
-- **IEEE publication · INSPIRE 2025** · [*ML-Powered Platform for Real-Time Historical Site Identification and Narrative Generation using Deep Learning*](https://ieeexplore.ieee.org/document/11300486)
-- **Intellecthon 2025** · Best Innovative Idea
-
-## Tools & interests
+## Beyond the application
 
 Linux and NixOS · systemd and Bash · Docker and self-hosting · Tailscale · PostgreSQL and SQLite
 
 ---
 
 <div align="center">
-  <sub>Learning by building. Curious about the systems underneath.</sub>
+  <sub>Building steadily, learning by making, and paying attention to what runs underneath.</sub>
 </div>
